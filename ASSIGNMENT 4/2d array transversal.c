@@ -1,0 +1,33 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    #define ROWS 6
+    #define COLS 4
+
+{
+    int i, j;
+
+    int arr[ROWS][COLS] = {
+        { 1,  2,  3,  4},
+        { 5,  6,  7,  8},
+        { 9, 10, 11, 12},
+        {13, 14, 15, 16},
+        {17, 18, 19, 20},
+        {21, 22, 23, 24}
+    };
+
+    for (i = 0; i < ROWS; ++i) {
+        for (j = 0; j < COLS; ++j)
+            printf("arr[%d][%d] = %2d   ", i, j, arr[i][j]);
+        printf("\n");
+    }
+    return 0;
+}
+
+
+
+
+    return 0;
+}
